@@ -1,0 +1,31 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Local database
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Saved debug output (Ignition error dumps)
+t1.html

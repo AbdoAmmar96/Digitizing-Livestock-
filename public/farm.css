@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-image: url('../imgs/farms.jpg');
+  background-size: cover;
+}
+p {
+  color: rgba(0, 0, 0, 0.607);
+  padding: 10px;
+}
+span {
+  color: rgb(9, 136, 11);
+}
+.containeer {
+  position: relative;
+  max-width: 700px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.53);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+.containeer header {
+  font-size: 30px;
+  color: #333;
+  font-weight: 500;
+  text-align: center;
+}
+.containeer .form {
+  margin-top: 30px;
+}
+.form .input-box {
+  width: 100%;
+  margin-top: 20px;
+}
+.input-box label {
+  color: #333;
+}
+.form :where(.input-box input, .select-box) {
+  position: relative;
+  height: 50px;
+  width: 100%;
+  outline: none;
+  font-size: 1rem;
+  color: #707070;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0 15px;
+}
+.input-box input:focus {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+.form .column {
+  display: flex;
+  column-gap: 15px;
+}
+
+.form .one-box {
+  margin-top: 20px;
+}
+.one-box h3 {
+  color: #333;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+.form :where(.one-option, .one) {
+  display: flex;
+  align-items: center;
+  column-gap: 50px;
+  flex-wrap: wrap;
+}
+.form .one {
+  column-gap: 5px;
+}
+.one input {
+  accent-color: rgb(26, 111, 11);
+}
+.form :where(.one input, .one label) {
+  cursor: pointer;
+}
+.one label {
+  color: #707070;
+}
+.address :where(input, .select-box) {
+  margin-top: 15px;
+}
+.select-box select {
+  height: 100%;
+  width: 100%;
+  outline: none;
+  border: none;
+  color: #707070;
+  font-size: 1rem;
+}
+
+.form button {
+  margin-top: 30px;
+  border: none;
+  background: rgb(30, 102, 30);
+
+}
+.form-check{
+  display: flex;
+  height: 50px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.63);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.form button:hover {
+  background: rgb(6, 77, 34);
+}
+/*Responsive*/
+@media screen and (max-width: 500px) {
+  .form .column {
+    flex-wrap: wrap;
+  }
+  .form :where(.one-option, .one) {
+    row-gap: 15px;
+  }
+}
